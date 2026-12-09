@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无忧润色51runse | 中文学术论文润色与投稿语言服务</title>
+<meta name="description" content="无忧润色51runse专注中文学术论文语言润色与投稿支持，提供逐句语法修订、审稿意见回复辅导、期刊格式校对与术语统一服务，帮助研究者更清晰地表达研究成果。">
+<meta name="keywords" content="无忧润色51runse,论文润色,学术润色,语言润色,期刊投稿,审稿意见回复">
+<meta name="author" content="无忧润色51runse">
+<link rel="canonical" href="https://www.51runse.com/">
+<meta property="og:title" content="无忧润色51runse | 中文学术论文润色与投稿语言服务">
+<meta property="og:description" content="逐句语法修订、术语统一、审稿意见回复辅导与期刊格式校对，让研究成果表达更清晰。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "无忧润色51runse",
+  "url": "https://www.51runse.com/",
+  "description": "无忧润色51runse 提供学术论文语言润色、术语统一、期刊格式校对与审稿意见回复辅导服务。",
+  "foundingDate": "2016",
+  "areaServed": "CN",
+  "knowsAbout": ["论文润色", "学术语言润色", "期刊投稿支持", "审稿意见回复"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#14514e;
+  --brand-light:#e6f2f1;
+  --accent:#c2703c;
+  --ink:#1b2a2a;
+  --ink-soft:#42585a;
+  --line:#d7e3e2;
+  --bg:#f7fbfb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,81,78,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .5em}
+h1{font-size:clamp(1.7rem,4vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--brand);background:var(--brand-light);
+  padding:.32em .9em;border-radius:999px;margin-bottom:.9em;font-weight:600;
+}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,251,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-dark)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#2f9c93);
+  color:#fff;display:grid;place-items:center;font-size:1rem;letter-spacing:.5px;
+}
+.nav-links{display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap;list-style:none;padding:0}
+.nav-links a{
+  display:block;padding:.4em .8em;border-radius:999px;font-size:.9rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45em .7em;font-size:1rem;cursor:pointer;color:var(--brand-dark);
+}
+@media(max-width:860px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;flex-direction:column;width:100%;margin:0;padding-top:.5rem;
+    border-top:1px solid var(--line);
+  }
+  .nav-links.open{display:flex}
+  .nav-bar{flex-wrap:wrap}
+  .nav-links a{padding:.6em .8em}
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(47,156,147,.22),transparent 70%),
+    radial-gradient(700px 380px at 0% 110%,rgba(194,112,60,.14),transparent 70%),
+    linear-gradient(180deg,#f2fafa,#f7fbfb);
+  padding:clamp(2rem,6vw,4.2rem) 0 clamp(1.8rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.hero p.lead{font-size:clamp(1rem,1.8vw,1.15rem);color:var(--ink-soft);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4em;cursor:pointer;
+  border:1px solid transparent;border-radius:999px;padding:.62em 1.3em;
+  font-size:.95rem;font-weight:600;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,111,107,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;padding:0;list-style:none}
+.hero-stats li strong{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.hero-stats li span{font-size:.82rem;color:var(--ink-soft)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:calc(var(--radius) + 6px);
+  box-shadow:var(--shadow);padding:clamp(1rem,2.5vw,1.6rem);
+}
+.hero-card h3{font-size:1.05rem;margin-bottom:.7em}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;font-size:.92rem;color:var(--ink-soft)}
+.checklist li{display:flex;gap:.55rem;align-items:flex-start}
+.checklist li::before{content:"✓";color:var(--brand);font-weight:800;flex:0 0 auto}
+/* sections */
+section{padding:clamp(2.2rem,5.5vw,4rem) 0}
+.section-head{max-width:44em;margin-bottom:clamp(1.2rem,3vw,2rem)}
+.section-head p{color:var(--ink-soft)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* service grid */
+.grid{display:grid;gap:clamp(.9rem,2vw,1.4rem)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:980px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1rem,2.2vw,1.5rem);transition:transform .2s,box-shadow .2s,border-color .2s;
+  position:relative;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd9d6}
+.card h3{margin-bottom:.45em}
+.card p{font-size:.93rem;color:var(--ink-soft);margin-bottom:.6em}
+.tagline{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42em 1.05em;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 240px;min-width:0;padding:.68em 1em;border:1px solid var(--line);border-radius:999px;
+  font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,107,.16)}
+.result-note{font-size:.85rem;color:var(--ink-soft);margin-bottom:.8rem}
+.case-card .meta{display:flex;justify-content:space-between;gap:.6rem;font-size:.78rem;color:var(--ink-soft);margin-top:.8em;border-top:1px dashed var(--line);padding-top:.6em}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius)}
+/* process */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.1rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-weight:800;color:var(--brand);font-size:.9rem;letter-spacing:.1em;display:block;margin-bottom:.4em;
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+/* why + stats */
+.why-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3.5vw,2.6rem);align-items:start}
+@media(max-width:860px){.why-grid{grid-template-columns:1fr}}
+.why-list{list-style:none;padding:0;margin:0;display:grid;gap:.85rem}
+.why-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.05rem;font-size:.93rem;
+}
+.why-list strong{color:var(--brand-dark)}
+.quote-card{
+  background:linear-gradient(150deg,var(--brand-dark),#2b8a82);color:#eaf6f5;
+  border-radius:calc(var(--radius) + 4px);padding:clamp(1.2rem,3vw,1.8rem);
+  box-shadow:var(--shadow);
+}
+.quote-card p{color:#d8eeec;font-size:.95rem}
+.quote-card .author{font-size:.82rem;color:#bfe3e0;margin:0}
+.avatars{display:flex;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+.avatar{
+  background:#fff;color:var(--brand-dark);border-radius:999px;padding:.35em .85em;font-size:.8rem;font-weight:700;
+}
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#bcd9d6;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:.97rem;color:var(--brand-dark);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7em 0 0;font-size:.92rem;color:var(--ink-soft)}
+/* action strip */
+.action-strip{
+  background:#fff;border:1px solid var(--line);border-radius:calc(var(--radius) + 4px);
+  padding:clamp(1.1rem,3vw,1.7rem);display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow);
+}
+.action-strip h3{margin:0}
+.mini-actions{display:flex;gap:.55rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4em;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.5em 1.05em;font-size:.88rem;font-family:inherit;cursor:pointer;
+  color:var(--ink-soft);transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.icon-btn.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.icon-btn.on.like{background:#fdeee5;border-color:var(--accent);color:#9c5326}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.2rem)}
+@media(max-width:820px){.contact-grid{grid-template-columns:1fr}}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1rem,2.5vw,1.6rem)}
+.form-row{display:grid;gap:.9rem}
+label{display:block;font-size:.86rem;font-weight:700;color:var(--ink-soft);margin-bottom:.3em}
+input[type=text],input[type=email],select,textarea{
+  width:100%;padding:.7em 1em;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.94rem;background:#fbfefe;color:var(--ink);
+}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,107,.16)}
+textarea{min-height:104px;resize:vertical}
+.form-tip{font-size:.82rem;color:var(--ink-soft)}
+.submit-msg{font-size:.88rem;color:var(--brand-dark);font-weight:700;margin-top:.6rem;min-height:1.4em}
+.info-list{list-style:none;padding:0;margin:0;display:grid;gap:.8rem;font-size:.93rem}
+.info-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem}
+.info-list strong{display:block;color:var(--brand-dark);font-size:.85rem;letter-spacing:.05em}
+/* footer */
+.site-footer{background:#0f3a38;color:#cfe5e3;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media(max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:.98rem;letter-spacing:.06em}
+.site-footer a{color:#cfe5e3}
+.site-footer a:hover{color:#fff}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.copyright{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.8rem;color:#a7cbc8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+/* toast & backtop */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7em 1.3em;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 28px rgba(15,58,56,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;max-width:80vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 22px rgba(31,111,107,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s,background .2s;z-index:90;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(15,40,38,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:120;
+}
+.modal.open{display:flex}
+.modal-body{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:clamp(1.2rem,3vw,1.8rem);box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-body h3{margin-bottom:.4em}
+.modal-body p{font-size:.93rem;color:var(--ink-soft)}
+.modal-close{
+  margin-top:1rem;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.5em 1.2em;font-family:inherit;font-size:.9rem;cursor:pointer;color:var(--brand-dark);
+}
+.modal-close:hover{border-color:var(--brand)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .55s,transform .55s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="无忧润色51runse 首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      <span>无忧润色51runse</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#services">润色服务</a></li>
+      <li><a href="#cases">案例库</a></li>
+      <li><a href="#process">交付流程</a></li>
+      <li><a href="#why">为何选择</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">稿件提交</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">学术语言服务 · 专注表达清晰</span>
+        <h1 id="heroTitle">无忧润色51runse</h1>
+        <p class="lead">无忧润色51runse面向高校研究者、硕博士与科研团队，提供中文学术论文的语言润色、术语统一、期刊格式校对与审稿意见回复辅导。我们不替作者做研究，只让研究成果被更准确地读懂。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">提交稿件评估</a>
+          <a class="btn btn-ghost" href="#services">查看润色范围</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>9 类</strong><span>覆盖语言与格式环节</span></li>
+          <li><strong>48 小时</strong><span>常规稿件首轮返回</span></li>
+          <li><strong>3 轮</strong><span>修改意见免费复检</span></li>
+        </ul>
+      </div>
+      <div class="hero-card">
+        <h3>首轮免费试润色</h3>
+        <ul class="checklist">
+          <li>抽取正文 600 字做逐句修订示例</li>
+          <li>给出术语一致性清单与风险提示</li>
+          <li>标注期刊格式偏差与图表说明问题</li>
+          <li>评估结果不影响后续报价与服务选择</li>
+        </ul>
+        <p class="form-tip" style="margin-top:1rem;margin-bottom:0">适合首次接触学术润色的作者，先看效果再决定深度服务。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">服务矩阵</span>
+        <h2 id="servicesTitle">润色不只是改错字，而是重建论文的表达秩序</h2>
+        <p>无忧润色51runse把语言润色拆成可交付、可复核的环节：从句子层面的语法与逻辑，到章节层面的信息密度，再到期刊层面的格式与术语规范，每一层都给出可追溯的修改说明。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card reveal">
+          <span class="tagline">语言层</span>
+          <h3>逐句语法与语序修订</h3>
+          <p>处理成分残缺、搭配不当、长句拖沓与逻辑连接缺失，重点保留作者原意，避免润色后语义漂移。</p>
+          <p>交付附修改对照，标注每处调整的原因，便于作者复盘写作习惯。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tagline">术语层</span>
+          <h3>专业术语一致性校对</h3>
+          <p>建立全文术语表，统一同一概念的不同叫法，纠正中英混用、缩写首次出现未定义等问题。</p>
+          <p>针对交叉学科稿件，额外核对相邻学科的惯用表述，降低审稿人理解成本。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tagline">结构层</span>
+          <h3>章节信息密度优化</h3>
+          <p>梳理引言的研究缺口陈述、方法部分的可复现描述、结果的呈现顺序与讨论的边界说明。</p>
+          <p>不新增数据与结论，仅调整信息组织方式，让论证链条更连贯。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tagline">格式层</span>
+          <h3>期刊格式与参考文献校对</h3>
+          <p>按目标期刊要求检查标题层级、图表题注、单位符号、参考文献著录顺序与标点规范。</p>
+          <p>输出格式偏差清单，方便作者在投稿系统中一次性修正。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tagline">投稿层</span>
+          <h3>审稿意见回复辅导</h3>
+          <p>帮助作者拆解审稿人意见，区分必须回应与可解释的条目，组织逐条回复的结构与语气。</p>
+          <p>提供回复信模板与常见措辞示例，作者保留最终判断权。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tagline">表达层</span>
+          <h3>摘要与图表说明精修</h3>
+          <p>摘要部分压缩冗余背景、突出方法与结论；图表说明补齐变量、样本与统计口径。</p>
+          <p>让读者在不读全文的情况下，也能准确理解研究做了什么、发现了什么。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="alt" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">案例库</span>
+        <h2 id="casesTitle">按学科筛选真实润色场景</h2>
+        <p>下面整理了不同学科常见的表达问题与处理方式，可先选择学科标签，再用关键词搜索你关心的环节。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="学科筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="医学生命">医学生命</button>
+        <button class="chip" data-cat="工程技术">工程技术</button>
+        <button class="chip" data-cat="人文社科">人文社科</button>
+        <button class="chip" data-cat="经管商科">经管商科</button>
+      </div>
+      <div class="search-row">
+        <input type="text" id="caseSearch" placeholder="搜索案例关键词，例如：讨论、术语、图表说明" aria-label="搜索润色案例">
+        <button class="btn btn-ghost" id="clearSearch" type="button">清空</button>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 条案例</p>
+      <div class="grid g3" id="caseGrid">
+        <article class="card case-card" data-cat="医学生命" data-text="临床 队列 统计 讨论 边界 术语">
+          <span class="tagline">医学生命</span>
+          <h3>临床队列研究的讨论部分梳理</h3>
+          <p>原稿在讨论中混入方法细节，因果表述偏强。润色时统一结局指标名称，补充局限性描述，弱化超出数据的推断。</p>
+          <div class="meta"><span>语言层 · 结构层</span><span>约 1.1 万字</span></div>
+        </article>
+        <article class="card case-card" data-cat="工程技术" data-text="材料 表征 图表 说明 单位 符号">
+          <span class="tagline">工程技术</span>
+          <h3>材料表征章节的图表说明重写</h3>
+          <p>图题缺少测试条件与样本编号，正文与图表符号不一致。按期刊规范统一单位、缩写与编号体系。</p>
+          <div class="meta"><span>格式层 · 表达层</span><span>约 8000 字</span></div>
+        </article>
+        <article class="card case-card" data-cat="人文社科" data-text="概念 术语 理论 引用 摘要">
+          <span class="tagline">人文社科</span>
+          <h3>理论概念的多译名统一</h3>
+          <p>同一概念在全文出现三种译法，且首次出现未标注原文。建立术语对照表，统一行文并规范外文括注。</p>
+          <div class="meta"><span>术语层 · 格式层</span><span>约 1.5 万字</span></div>
+        </article>
+        <article class="card case-card" data-cat="经管商科" data-text="问卷 量表 结果 统计 表述">
+          <span class="tagline">经管商科</span>
+          <h3>问卷研究结果部分的表述规范</h3>
+          <p>统计结果与文字描述顺序错位，显著性表述不统一。调整呈现顺序，规范统计量、自由度与概率值的写法。</p>
+          <div class="meta"><span>语言层 · 表达层</span><span>约 9500 字</span></div>
+        </article>
+        <article class="card case-card" data-cat="医学生命" data-text="审稿 意见 回复 信函 语气">
+          <span class="tagline">医学生命</span>
+          <h3>审稿意见逐条回复组织</h3>
+          <p>审稿人提出样本量与方法描述不足。协助作者拆分意见、补充说明位置，调整回复信的语气与结构。</p>
+          <div class="meta"><span>投稿层</span><span>回复信 3 页</span></div>
+        </article>
+        <article class="card case-card" data-cat="工程技术" data-text="摘要 关键词 可复现 方法 描述">
+          <span class="tagline">工程技术</span>
+          <h3>摘要压缩与关键词重选</h3>
+          <p>原摘要背景占比过高，方法与结论信息不足。重构信息比例，并按检索习惯重新推荐的检索词。</p>
+          <div class="meta"><span>表达层 · 语言层</span><span>约 3000 字</span></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的案例，试试更宽泛的关键词，例如“术语”“图表”“讨论”。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">交付流程</span>
+        <h2 id="processTitle">从稿件评估到定稿复检的四步</h2>
+        <p>每一步都有明确的输入与输出，避免“改了但不知道改了什么”的情况。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>稿件评估</h3>
+          <p>确认学科、目标期刊与稿件体量，给出服务范围与预估周期，并提供试润色样本。</p>
+        </div>
+        <div class="step reveal">
+          <h3>分层润色</h3>
+          <p>按语言、术语、结构、格式四层推进，边改边生成修改说明与术语表。</p>
+        </div>
+        <div class="step reveal">
+          <h3>对照交付</h3>
+          <p>提交修订稿、留痕版与问题清单，作者可逐条确认或提出异议。</p>
+        </div>
+        <div class="step reveal">
+          <h3>复检定稿</h3>
+          <p>作者根据意见调整后回传，进行三轮以内的免费复检，确保术语与格式前后一致。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="alt" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">为何选择</span>
+        <h2 id="whyTitle">让润色成为一次可学习的写作复盘</h2>
+        <p>我们更希望作者在拿到定稿后，能读懂自己被改了什么、为什么这样改。</p>
+      </div>
+      <div class="why-grid">
+        <ul class="why-list">
+          <li class="reveal"><strong>学科匹配：</strong>按稿件所属领域分配具备相关阅读背景的润色人员，减少术语误判。</li>
+          <li class="reveal"><strong>修改可追溯：</strong>留痕版逐处标注调整类型，作者可一键筛选查看语法、术语或结构修改。</li>
+          <li class="reveal"><strong>不越界：</strong>不代写数据、不虚构结论、不改动研究设计，只处理语言与呈现。</li>
+          <li class="reveal"><strong>沟通透明：</strong>报价基于字数与层级，不含隐性加项，复检次数提前写明。</li>
+          <li class="reveal"><strong>隐私保护：</strong>稿件仅服务团队可见，项目结束后按约定期限清理副本。</li>
+        </ul>
+        <div class="quote-card reveal">
+          <h3 style="color:#fff">来自作者的反馈</h3>
+          <p>“第一次看到有人把我的长句拆开之后，还告诉我为什么原来那样读起来吃力。改完的稿子读起来顺了，自己也学会了怎么组织段落。”</p>
+          <p class="author">—— 某高校教育学方向作者</p>
+          <div class="avatars">
+            <span class="avatar">医学生命</span>
+            <span class="avatar">工程技术</span>
+            <span class="avatar">人文社科</span>
+            <span class="avatar">经管商科</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">投稿前最常被问到的几个问题</h2>
+        <p>如果下面没有覆盖你的情况，可以在页面底部提交问题，我们会连同稿件一起评估。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>润色会改变我的研究结论吗？</summary>
+          <p>不会。无忧润色51runse的语言润色只处理表达层面的语法、语序、术语与格式，不增加数据、不替换结论，也不对研究设计做评价性改写。若发现表述与数据可能不符，我们会在问题清单中提示，由作者自行决定。</p>
+        </details>
+        <details>
+          <summary>稿件字数多，周期怎么安排？</summary>
+          <p>常规 1 万字以内的稿件首轮返回约 48 小时；超过 2 万字的稿件会先做分段交付，优先返回摘要、引言与结论，再处理方法与结果。加急需求可在提交时注明，评估后确认。</p>
+        </details>
+        <details>
+          <summary>参考文献和图表也需要处理吗？</summary>
+          <p>需要。格式层服务包含参考文献著录顺序、标点与缩写规范，以及图表题注、单位符号、编号体系的检查，并输出偏差清单，方便在投稿系统中集中修正。</p>
+        </details>
+        <details>
+          <summary>收到审稿意见后还能继续合作吗？</summary>
+          <p>可以。投稿层服务专门处理审稿意见回复，包括意见拆解、回复信结构建议与措辞调整。作者需自行判断哪些修改在学术上成立，我们只协助表达得更清楚、更有礼有节。</p>
+        </details>
+        <details>
+          <summary>如何保证稿件不外流？</summary>
+          <p>项目采用最小人员配置，仅分配必要的润色与复核人员；稿件副本在项目结束后按约定期限清理，不用于任何案例展示，除非作者另行书面同意。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="actionTitle">
+    <div class="wrap">
+      <div class="action-strip reveal">
+        <h3 id="actionTitle">如果这篇内容对你有帮助</h3>
+        <div class="mini-actions">
+          <button class="icon-btn like" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+          <button class="icon-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="icon-btn" id="copyBtn" type="button">🔗 复制链接</button>
+          <button class="icon-btn" id="shareBtn" type="button">📤 分享提示</button>
+          <button class="icon-btn" id="authorBtn" type="button">ℹ️ 服务说明</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">稿件提交</span>
+        <h2 id="contactTitle">描述你的稿件，获取润色建议</h2>
+        <p>填写学科、目标期刊与当前最困扰的环节，我们会给出服务范围与预估周期。表单仅作前端演示，提交后即时反馈。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="form-card" id="contactForm" novalidate>
+          <div class="form-row">
+            <div>
+              <label for="fieldName">称呼</label>
+              <input type="text" id="fieldName" name="name" placeholder="例如：李老师" autocomplete="name">
+            </div>
+            <div>
+              <label for="fieldEmail">联系邮箱</label>
+              <input type="email" id="fieldEmail" name="email" placeholder="name@example.com" autocomplete="email">
+            </div>
+            <div>
+              <label for="fieldCat">学科方向</label>
+              <select id="fieldCat" name="category">
+                <option>医学生命</option>
+                <option>工程技术</option>
+                <option>人文社科</option>
+                <option>经管商科</option>
+                <option>其他学科</option>
+              </select>
+            </div>
+            <div>
+              <label for="fieldNeed">最需要的环节</label>
+              <select id="fieldNeed" name="need">
+                <option>逐句语法与语序修订</option>
+                <option>专业术语一致性校对</option>
+                <option>期刊格式与参考文献校对</option>
+                <option>审稿意见回复辅导</option>
+                <option>摘要与图表说明精修</option>
+              </select>
+            </div>
+            <div>
+              <label for="fieldMsg">稿件情况简述</label>
+              <textarea id="fieldMsg" name="message" placeholder="例如：约 1.2 万字，已投一次被退修，审稿意见集中在方法描述与术语不一致。"></textarea>
+            </div>
+            <div>
+              <button class="btn btn-primary" type="submit">提交并获取建议</button>
+            </div>
+            <p class="submit-msg" id="submitMsg" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+        <div>
+          <ul class="info-list">
+            <li><strong>评估重点</strong>我们会先看稿件的学科属性与目标期刊层级，再判断需要语言层还是格式层的深度介入。</li>
+            <li><strong>返稿方式</strong>修订稿、留痕版与问题清单同步交付，作者可按段落逐条确认。</li>
+            <li><strong>复检承诺</strong>首轮交付后三轮以内免费复检，主要核对术语、编号与格式是否前后一致。</li>
+            <li><strong>沟通节奏</strong>重大调整前会先与作者确认，不擅自替换专业表述或删减论证内容。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>无忧润色51runse</h3>
+        <p style="font-size:.9rem;color:#bfe3e0">专注中文学术论文的语言润色、术语统一、格式校对与审稿意见回复辅导，让研究成果被更准确地理解。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="footer-links">
+          <li><a href="#services">润色服务</a></li>
+          <li><a href="#cases">案例库</a></li>
+          <li><a href="#process">交付流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务提示</h3>
+        <ul class="footer-links">
+          <li>不代写、不虚构研究数据</li>
+          <li>修改留痕，逐处可查</li>
+          <li>三轮以内免费复检</li>
+          <li>稿件信息按约定清理</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 无忧润色51runse · 学术语言服务</span>
+      <span>本页内容为服务说明用途</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-body">
+    <h3 id="modalTitle">无忧润色51runse 服务说明</h3>
+    <p>团队按学科分配润色人员，交付包含修订稿、留痕版与问题清单。所有修改仅涉及语言表达、术语一致性与格式规范，不涉及研究数据与结论。</p>
+    <p>复检范围为首轮交付后的术语、编号与格式一致性核对，三轮以内免费。如需调整服务层级，可在复检时提出。</p>
+    <button class="modal-close" id="modalClose" type="button">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var navLinks = document.getElementById("navLinks");
+  navToggle.addEventListener("click", function(){
+    var open = navLinks.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "关闭 ✕" : "菜单 ☰";
+  });
+  navLinks.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 860){
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "菜单 ☰";
+    }
+  });
+
+  /* 案例筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".case-card"));
+  var searchInput = document.getElementById("caseSearch");
+  var resultNote = document.getElementById("resultNote");
+  var emptyTip = document.getElementById("emptyTip");
+  var currentCat = "all";
+
+  function applyFilter(){
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === "all" || card.getAttribute("data-cat") === currentCat;
+      var text = (card.getAttribute("data-text") + " " + card.textContent).toLowerCase();
+      var qOk = q === "" || text.indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? "" : "none";
+      if(ok) shown++;
+    });
+    resultNote.textContent = "共 " + shown + " 条案例" + (currentCat === "all" ? "" : "（学科：" + currentCat + "）");
+    emptyTip.style.display = shown === 0 ? "block" : "none";
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.classList.remove("active"); });
+      chip.classList.add("active");
+      currentCat = chip.getAttribute("data-cat");
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener("input", applyFilter);
+  document.getElementById("clearSearch").addEventListener("click", function(){
+    searchInput.value = "";
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById("likeBtn");
+  var likeCount = document.getElementById("likeCount");
+  var liked = false;
+  var baseLike = 128;
+  likeBtn.addEventListener("click", function(){
+    liked = !liked;
+    likeCount.textContent = liked ? baseLike + 1 : baseLike;
+    likeBtn.classList.toggle("on", liked);
+    likeBtn.setAttribute("aria-pressed", liked ? "true" : "false");
+    likeBtn.firstChild.textContent = liked ? "👍 已赞 " : "👍 有用 ";
+    toast(liked ? "感谢认可，已记录你的反馈" : "已取消点赞");
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById("favBtn");
+  var faved = false;
+  favBtn.addEventListener("click", function(){
+    faved = !faved;
+    favBtn.classList.toggle("on", faved);
+    favBtn.textContent = faved ? "★ 已收藏" : "☆ 收藏";
+    favBtn.setAttribute("aria-pressed", faved ? "true" : "false");
+    toast(faved ? "已收藏本页，可在浏览器书签中查看" : "已取消收藏");
+  });
+
+  /* 复制链接 */
+  document.getElementById("copyBtn").addEventListener("click", function(){
+    var url = window.location.href;
+    function done(){ toast("链接已复制，可分享给同门"); }
+    function fallback(){
+      try{
+        var ta = document.createElement("textarea");
+        ta.value = url;
+        ta.setAttribute("readonly","");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        done();
+      }catch(e){
+        toast("复制失败，请手动选择地址栏链接");
+      }
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById("shareBtn").addEventListener("click", function(){
+    toast("分享提示：把本页链接发给需要润色的同学即可");
+  });
+
+  /* 服务说明弹窗 */
+  var modal = document.getElementById("infoModal");
+  var modalClose = document.getElementById("modalClose");
+  document.getElementById("authorBtn").addEventListener("click", function(){
+    modal.classList.add("open");
+    modalClose.focus();
+  });
+  modalClose.addEventListener("click", function(){ modal.classList.remove("open"); });
+  modal.addEventListener("click", function(e){
+    if(e.target === modal) modal.classList.remove("open");
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape" && modal.classList.contains("open")) modal.classList.remove("open");
+  });
+
+  /* 表单提交反馈 */
+  var form = document.getElementById("contactForm");
+  var submitMsg = document.getElementById("submitMsg");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = document.getElementById("fieldName").value.trim();
+    var email = document.getElementById("fieldEmail").value.trim();
+    if(!name){
+      submitMsg.textContent = "请填写称呼，方便我们回复时使用。";
+      document.getElementById("fieldName").focus();
+      return;
+    }
+    if(!email || email.indexOf("@") === -1){
+      submitMsg.textContent = "请填写有效的联系邮箱。";
+      document.getElementById("fieldEmail").focus();
+      return;
+    }
+    submitMsg.textContent = "已收到 " + name + " 的稿件说明，我们会在评估后与该邮箱联系。";
+    toast("提交成功，请留意邮件回复");
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById("backTop");
+  function onScroll(){
+    if(window.scrollY > 480){ backTop.classList.add("show"); }
+    else{ backTop.classList.remove("show"); }
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  backTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* 滚动显现 */
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); });
+  }
+
+  applyFilter();
+  onScroll();
+})();
+</script>
+</body>
+</html>
